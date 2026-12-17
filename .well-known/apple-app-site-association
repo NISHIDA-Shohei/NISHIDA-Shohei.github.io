@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["XD5X9TDNNJ.smartglass.shohei.nishida"],
+        "components": [
+          { "/": "/smartglass/*", "comment": "SmartGlass: Meta AI からの戻り先" }
+        ]
+      }
+    ]
+  }
+}
